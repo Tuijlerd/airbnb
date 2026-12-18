@@ -1,4 +1,4 @@
-const CACHE_NAAM = 'gastenhandleiding-v5';
+const CACHE_NAAM = 'gastenhandleiding-v6';
 
 const KERN_BESTANDEN = [
   './',
